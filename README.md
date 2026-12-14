@@ -29,7 +29,7 @@ disqusShortname = "xxxx"
   stackOverflowId = "#######"
   linkedinName = "dragos-plesca-52797444"
   description = "Demo site for a hugo theme"
-  google_analytics = "UA-xxxxxx-xx"
+  goatcounter = "yourcode"  # GoatCounter site code (yourcode.goatcounter.com)
 ```
 
 Notice the configuration necessary for disqus comments (just setting the disqusShortname); the twitter, github, stack overflow and linkedin handlers (for the site sidebar); the site description and enabling Google Analytics reporting.
